@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "sebtro_trails",
+	"version": "${version}",
+	"name": "Player Effects",
+	"description": "Player Effects: the Phantom trail behind players, plus Kill and Mace effects. Only you see them.",
+	"authors": [
+		"Sebtro"
+	],
+	"contributors": [
+		"bauloo (kill and mace effects, from Bauloo Styles, used with permission)"
+	],
+	"license": "none",
+	"icon": "assets/sebtro_trails/icon.png",
+	"environment": "client",
+	"mixins": ["sebtro_trails.mixins.json"],
+	"entrypoints": {
+		"client": [
+			"de.sebtro.trails.TrailsClient"
+		],
+		"modmenu": [
+			"de.sebtro.trails.TrailsModMenu"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"fabric-key-binding-api-v1": "*",
+		"fabric-events-interaction-v0": "*",
+		"fabric-rendering-v1": "*",
+		"fabric-lifecycle-events-v1": "*",
+		"minecraft": "1.21.11"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
